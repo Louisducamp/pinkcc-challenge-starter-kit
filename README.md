@@ -1,6 +1,6 @@
 # PINKCC Challenge: starter kit
 
-Small Python scripts to prepare and check a submission. MRI cases only.
+Small Python scripts to prepare and check a submission.
 
 ## Install
 
